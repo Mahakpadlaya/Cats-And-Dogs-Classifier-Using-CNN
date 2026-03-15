@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Model weights
+*.pth
+*.pt
+
+# Logs
+*.log
+
+# Dataset folders
+train/
+
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE folders
+.vscode/
+.idea/
+
+# Build files
+build/
+dist/
